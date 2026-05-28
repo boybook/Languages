@@ -90,6 +90,17 @@ chunk-generation:
  #読み込みのキューが待機できるチャンクのサイズ
  population-queue-size: 8
 
+optimization:
+ liquid-flow:
+  equivalent-optimization: false
+  visibility-scheduling: false
+  normal-update-deduplication: false
+  liquid-update-around-suppression: false
+  max-liquid-normal-updates-per-tick: -1
+  max-liquid-scheduled-updates-per-tick: -1
+  visibility-chunk-radius: 1
+  visibility-sub-chunk-radius: -1
+
 ticks-per:
  animal-spawns: 400
  monster-spawns: 1
